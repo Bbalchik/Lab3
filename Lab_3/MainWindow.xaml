@@ -1,0 +1,42 @@
+﻿<Window x:Class="Lab_3.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Lab_3"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="350" Width="500">
+
+    <Canvas x:Name="MainCanvas">
+
+        <TextBlock
+            Canvas.Left="132"
+            Canvas.Top="61"
+            Width="236"
+            Height="28"
+            FontSize="14"
+            Text="Треба робити лабораторні з ООП" />
+
+        <Button x:Name="Btn_Learn"
+            Content="Робити дз 🤓"
+            Click="Btn_Learn_Click"
+            Canvas.Left="93"
+            Canvas.Top="200"
+            Width="142"
+            Height="35"
+            FontSize="14"
+            Background="LightGray"
+            MouseEnter="Btn_Learn_MouseEnter" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+
+        <Button x:Name="Btn_Spc"
+            Content="Скачати Dota 2"
+            Click="Btn_Spc_Click"
+            Canvas.Left="260"
+            Canvas.Top="200"
+            Width="150"
+            Height="35"
+            FontSize="14"
+            Background="LightGray" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+
+    </Canvas>
+</Window>
